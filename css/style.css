@@ -9,6 +9,7 @@
   --turquoise-clair: #e3f4f3;
   --orange: #e2672e;
   --orange-fonce: #c4521d;
+  --orange-tres-fonce: #a8431a;
   --blanc: #ffffff;
   --gris-clair: #f4f5f6;
   --gris: #d9dcdf;
@@ -116,7 +117,10 @@ h3 {
 
 .nav a:hover,
 .nav a[aria-current="page"] {
-  color: var(--turquoise);
+  color: var(--turquoise-fonce);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
 }
 
 /* ---------- Footer ---------- */
@@ -165,7 +169,7 @@ h3 {
 .btn {
   display: inline-block;
   padding: 0.8rem 1.6rem;
-  background-color: var(--orange);
+  background-color: var(--orange-fonce);
   color: var(--blanc);
   font-weight: 700;
   text-decoration: none;
@@ -178,7 +182,7 @@ h3 {
 }
 
 .btn:hover {
-  background-color: var(--orange-fonce);
+  background-color: var(--orange-tres-fonce);
 }
 
 .btn-blanc {
@@ -280,7 +284,7 @@ h3 {
 
 /* ---------- Bandeau d'appel ---------- */
 .bandeau {
-  background-color: var(--turquoise);
+  background-color: var(--turquoise-fonce);
   color: var(--blanc);
   text-align: center;
 }
@@ -313,7 +317,7 @@ h3 {
 /* ---------- Page activités ---------- */
 .etiquette {
   display: inline-block;
-  background-color: var(--orange);
+  background-color: var(--orange-fonce);
   color: var(--blanc);
   font-size: 0.8rem;
   font-weight: 700;
@@ -472,6 +476,10 @@ h3 {
 
   h2 {
     font-size: 1.45rem;
+  }
+
+  .site-header {
+    position: static;
   }
 
   .header-inner {
