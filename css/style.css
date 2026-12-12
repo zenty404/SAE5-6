@@ -160,3 +160,135 @@ h3 {
   text-align: center;
   font-size: 0.85rem;
 }
+
+/* ---------- Boutons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  background-color: var(--orange);
+  color: var(--blanc);
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  border-radius: var(--rayon);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: var(--orange-fonce);
+}
+
+.btn-blanc {
+  background-color: var(--blanc);
+  color: var(--turquoise-fonce);
+}
+
+.btn-blanc:hover {
+  background-color: var(--gris-clair);
+}
+
+/* ---------- Sections ---------- */
+.section {
+  padding: 4rem 0;
+}
+
+.section-grise {
+  background-color: var(--gris-clair);
+}
+
+.titre-section {
+  text-align: center;
+}
+
+.intro-section {
+  text-align: center;
+  color: var(--texte-doux);
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+}
+
+.deux-colonnes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+/* Emplacement photo en attendant les vraies images */
+.photo {
+  background-color: var(--turquoise-clair);
+  border: 2px dashed var(--turquoise);
+  border-radius: var(--rayon);
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  color: var(--turquoise-fonce);
+}
+
+/* ---------- Accueil : hero ---------- */
+.hero {
+  background-color: var(--turquoise-clair);
+  padding: 4rem 0;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-texte p {
+  font-size: 1.1rem;
+  color: var(--texte-doux);
+  margin-bottom: 2rem;
+}
+
+.hero-photo {
+  background-color: var(--blanc);
+}
+
+/* ---------- Cartes des pôles ---------- */
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.carte {
+  background-color: var(--blanc);
+  border: 1px solid var(--gris);
+  border-top: 5px solid var(--turquoise);
+  border-radius: var(--rayon);
+  padding: 1.8rem;
+}
+
+.carte:nth-child(2) {
+  border-top-color: var(--orange);
+}
+
+.carte a {
+  font-weight: 700;
+  color: var(--orange-fonce);
+}
+
+/* ---------- Bandeau d'appel ---------- */
+.bandeau {
+  background-color: var(--turquoise);
+  color: var(--blanc);
+  text-align: center;
+}
+
+.bandeau h2 {
+  color: var(--blanc);
+}
+
+.bandeau p {
+  margin-bottom: 2rem;
+}
