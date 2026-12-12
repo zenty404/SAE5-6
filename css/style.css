@@ -356,3 +356,79 @@ h3 {
 .hub .btn {
   margin-top: 1rem;
 }
+
+/* ---------- Page contact ---------- */
+.contact {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.champ {
+  margin-bottom: 1.2rem;
+}
+
+.champ label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  width: 100%;
+  padding: 0.7rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--texte);
+  border: 1px solid var(--gris);
+  border-radius: var(--rayon);
+  background-color: var(--blanc);
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  outline: 2px solid var(--turquoise);
+  border-color: var(--turquoise);
+}
+
+.champ textarea {
+  resize: vertical;
+}
+
+.coordonnees {
+  background-color: var(--gris-clair);
+  border-left: 5px solid var(--turquoise);
+  border-radius: var(--rayon);
+  padding: 2rem;
+}
+
+.bloc-info {
+  margin-bottom: 1.5rem;
+}
+
+.bloc-info h3 {
+  font-size: 1rem;
+  color: var(--orange-fonce);
+  margin-bottom: 0.3rem;
+}
+
+.bloc-info p {
+  margin: 0;
+}
+
+.reseaux {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.reseaux a {
+  font-weight: 600;
+}
