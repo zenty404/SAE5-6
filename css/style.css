@@ -1,0 +1,162 @@
+/* ==========================================================
+   INGECO TERRITOIRES - Feuille de style commune
+   ========================================================== */
+
+/* ---------- Variables ---------- */
+:root {
+  --turquoise: #1f9e96;
+  --turquoise-fonce: #15756f;
+  --turquoise-clair: #e3f4f3;
+  --orange: #e2672e;
+  --orange-fonce: #c4521d;
+  --blanc: #ffffff;
+  --gris-clair: #f4f5f6;
+  --gris: #d9dcdf;
+  --texte: #23292f;
+  --texte-doux: #5a636b;
+
+  --police: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --largeur-max: 1100px;
+  --rayon: 8px;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--police);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--texte);
+  background-color: var(--blanc);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: var(--turquoise-fonce);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2.4rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: var(--turquoise-fonce);
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+.container {
+  width: 90%;
+  max-width: var(--largeur-max);
+  margin: 0 auto;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background-color: var(--blanc);
+  border-bottom: 3px solid var(--turquoise);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--turquoise);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--orange);
+}
+
+.nav ul {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav a {
+  color: var(--texte);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav a:hover,
+.nav a[aria-current="page"] {
+  color: var(--turquoise);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background-color: var(--texte);
+  color: var(--gris);
+  padding: 2.5rem 0 1rem;
+  margin-top: 4rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.site-footer h3 {
+  color: var(--blanc);
+  font-size: 1.05rem;
+}
+
+.site-footer a {
+  color: var(--gris);
+}
+
+.site-footer a:hover {
+  color: var(--orange);
+}
+
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-bas {
+  border-top: 1px solid var(--texte-doux);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+}
