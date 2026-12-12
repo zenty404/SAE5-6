@@ -292,3 +292,67 @@ h3 {
 .bandeau p {
   margin-bottom: 2rem;
 }
+
+/* ---------- En-tête des pages intérieures ---------- */
+.entete-page {
+  background-color: var(--turquoise-clair);
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.entete-page h1 {
+  color: var(--turquoise-fonce);
+}
+
+.entete-page p {
+  color: var(--texte-doux);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* ---------- Page activités ---------- */
+.etiquette {
+  display: inline-block;
+  background-color: var(--orange);
+  color: var(--blanc);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  margin: 0 0 0.8rem;
+}
+
+/* Inverse l'ordre texte / photo pour alterner */
+.inverse > div:first-child {
+  order: 2;
+}
+
+.liste {
+  padding-left: 1.2rem;
+}
+
+.liste li {
+  margin-bottom: 0.4rem;
+}
+
+.liste li::marker {
+  color: var(--orange);
+}
+
+.hub {
+  text-align: center;
+  border-top: 4px solid var(--orange);
+  background-color: #fdf0e9;
+}
+
+.hub p {
+  max-width: 650px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hub .btn {
+  margin-top: 1rem;
+}
