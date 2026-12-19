@@ -12,10 +12,10 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo">INGECO <span>TERRITOIRES</span></a>
-      <nav class="nav" aria-label="Navigation principale">
+      <nav class="nav">
         <ul>
           <li><a href="index.html">Accueil</a></li>
-          <li><a href="activites.html" aria-current="page">Nos activités</a></li>
+          <li><a href="activites.html" class="actif">Nos activités</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -53,7 +53,11 @@
 
     <!-- Pôle 2 -->
     <section class="section section-grise" id="formation">
-      <div class="container deux-colonnes inverse">
+      <!-- Photo placée avant le texte pour alterner -->
+      <div class="container deux-colonnes">
+        <div class="photo">
+          <p>[Photo : une session de formation]</p>
+        </div>
         <div>
           <p class="etiquette">Pôle 2</p>
           <h2>Formation</h2>
@@ -63,9 +67,6 @@
             <li>[Formation proposée n°2]</li>
             <li>[Formation proposée n°3]</li>
           </ul>
-        </div>
-        <div class="photo">
-          <p>[Photo : une session de formation]</p>
         </div>
       </div>
     </section>

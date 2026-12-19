@@ -2,205 +2,187 @@
    INGECO TERRITOIRES - Feuille de style commune
    ========================================================== */
 
-/* ---------- Variables ---------- */
-:root {
-  --turquoise: #1f9e96;
-  --turquoise-fonce: #15756f;
-  --turquoise-clair: #e3f4f3;
-  --orange: #e2672e;
-  --orange-fonce: #c4521d;
-  --orange-tres-fonce: #a8431a;
-  --blanc: #ffffff;
-  --gris-clair: #f4f5f6;
-  --gris: #d9dcdf;
-  --texte: #23292f;
-  --texte-doux: #5a636b;
-
-  --police: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
-  --largeur-max: 1100px;
-  --rayon: 8px;
-}
+/* ---------- Couleurs utilisées (issues du logo) ----------
+   turquoise          #1f9e96   (logo, bordures, décorations)
+   turquoise foncé    #15756f   (fonds sous texte blanc, titres, liens)
+   turquoise clair    #e3f4f3   (fonds de bandeaux)
+   orange             #e2672e   (logo, bordures, décorations)
+   orange foncé       #c4521d   (boutons, étiquettes)
+   orange très foncé  #a8431a   (survol des boutons)
+   gris clair         #f4f5f6   (sections grises)
+   gris               #d9dcdf   (bordures, texte du pied de page)
+   texte              #23292f
+   texte doux         #5a636b
+   ---------------------------------------------------------- */
 
 /* ---------- Base ---------- */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
 body {
   margin: 0;
-  font-family: var(--police);
-  font-size: 1rem;
-  line-height: 1.6;
-  color: var(--texte);
-  background-color: var(--blanc);
-}
-
-img {
-  max-width: 100%;
-  display: block;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 100%;
+  color: #23292f;
+  background-color: #ffffff;
 }
 
 a {
-  color: var(--turquoise-fonce);
+  color: #15756f;
 }
 
 h1,
 h2,
 h3 {
-  line-height: 1.25;
   margin-top: 0;
 }
 
 h1 {
-  font-size: 2.4rem;
+  font-size: 2.4em;
 }
 
 h2 {
-  font-size: 1.8rem;
-  color: var(--turquoise-fonce);
+  font-size: 1.8em;
+  color: #15756f;
 }
 
 h3 {
-  font-size: 1.25rem;
+  font-size: 1.25em;
 }
 
 .container {
   width: 90%;
-  max-width: var(--largeur-max);
   margin: 0 auto;
 }
 
 /* ---------- Header ---------- */
 .site-header {
-  background-color: var(--blanc);
-  border-bottom: 3px solid var(--turquoise);
-  position: sticky;
-  top: 0;
-  z-index: 10;
+  background-color: #ffffff;
+  border-bottom: 3px solid #1f9e96;
 }
 
+/* Le logo flotte à gauche, le menu est aligné à droite */
 .header-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 0;
+  padding: 1em 0;
+  text-align: right;
 }
 
 .logo {
-  font-size: 1.4rem;
+  float: left;
+  font-size: 1.4em;
   font-weight: 800;
-  letter-spacing: 0.03em;
-  color: var(--turquoise);
+  color: #1f9e96;
   text-decoration: none;
 }
 
 .logo span {
-  color: var(--orange);
+  color: #e2672e;
+}
+
+.nav {
+  display: inline-block;
 }
 
 .nav ul {
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  list-style: none;
+  list-style-type: none;
   margin: 0;
   padding: 0;
 }
 
+.nav li {
+  display: inline-block;
+  margin-left: 1.5em;
+}
+
 .nav a {
-  color: var(--texte);
+  color: #23292f;
   text-decoration: none;
   font-weight: 600;
 }
 
 .nav a:hover,
-.nav a[aria-current="page"] {
-  color: var(--turquoise-fonce);
+.nav a.actif {
+  color: #15756f;
   text-decoration: underline;
-  text-underline-offset: 6px;
-  text-decoration-thickness: 2px;
 }
 
 /* ---------- Footer ---------- */
 .site-footer {
-  background-color: var(--texte);
-  color: var(--gris);
-  padding: 2.5rem 0 1rem;
-  margin-top: 4rem;
+  background-color: #23292f;
+  color: #d9dcdf;
+  padding: 2.5em 0 1em;
+  margin-top: 4em;
 }
 
-.footer-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 2rem;
+.footer-inner > div {
+  display: inline-block;
+  width: 30%;
+  vertical-align: top;
+}
+
+.footer-inner > div + div {
+  margin-left: 3%;
 }
 
 .site-footer h3 {
-  color: var(--blanc);
-  font-size: 1.05rem;
+  color: #ffffff;
+  font-size: 1.05em;
 }
 
 .site-footer a {
-  color: var(--gris);
+  color: #d9dcdf;
 }
 
 .site-footer a:hover {
-  color: var(--orange);
+  color: #e2672e;
 }
 
 .site-footer ul {
-  list-style: none;
+  list-style-type: none;
   margin: 0;
   padding: 0;
 }
 
 .footer-bas {
-  border-top: 1px solid var(--texte-doux);
-  margin-top: 2rem;
-  padding-top: 1rem;
+  border-top: 1px solid #5a636b;
+  margin-top: 2em;
+  padding-top: 1em;
   text-align: center;
-  font-size: 0.85rem;
+  font-size: 0.85em;
 }
 
 /* ---------- Boutons ---------- */
 .btn {
   display: inline-block;
-  padding: 0.8rem 1.6rem;
-  background-color: var(--orange-fonce);
-  color: var(--blanc);
-  font-weight: 700;
+  padding: 0.8em 1.6em;
+  background-color: #c4521d;
+  color: #ffffff;
+  font-weight: bold;
   text-decoration: none;
-  border: none;
-  border-radius: var(--rayon);
+  border: 0;
+  border-radius: 8px;
   cursor: pointer;
-  font-family: inherit;
-  font-size: 1rem;
-  transition: background-color 0.2s;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1em;
 }
 
 .btn:hover {
-  background-color: var(--orange-tres-fonce);
+  background-color: #a8431a;
 }
 
 .btn-blanc {
-  background-color: var(--blanc);
-  color: var(--turquoise-fonce);
+  background-color: #ffffff;
+  color: #15756f;
 }
 
 .btn-blanc:hover {
-  background-color: var(--gris-clair);
+  background-color: #f4f5f6;
 }
 
 /* ---------- Sections ---------- */
 .section {
-  padding: 4rem 0;
+  padding: 4em 0;
 }
 
 .section-grise {
-  background-color: var(--gris-clair);
+  background-color: #f4f5f6;
 }
 
 .titre-section {
@@ -209,215 +191,215 @@ h3 {
 
 .intro-section {
   text-align: center;
-  color: var(--texte-doux);
-  max-width: 650px;
-  margin: 0 auto 2.5rem;
+  color: #5a636b;
+  width: 70%;
+  margin: 0 auto 2.5em;
 }
 
-.deux-colonnes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-  align-items: center;
+/* Deux colonnes côte à côte (texte / photo) */
+.deux-colonnes > div,
+.hero-inner > div {
+  display: inline-block;
+  width: 46%;
+  vertical-align: middle;
+}
+
+.deux-colonnes > div + div,
+.hero-inner > div + div {
+  margin-left: 5%;
 }
 
 /* Emplacement photo en attendant les vraies images */
 .photo {
-  background-color: var(--turquoise-clair);
-  border: 2px dashed var(--turquoise);
-  border-radius: var(--rayon);
-  min-height: 280px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background-color: #e3f4f3;
+  border: 2px dashed #1f9e96;
+  border-radius: 8px;
+  padding: 100px 0;
   text-align: center;
-  padding: 1rem;
-  color: var(--turquoise-fonce);
+  color: #15756f;
+}
+
+.photo p {
+  margin: 0 5%;
 }
 
 /* ---------- Accueil : hero ---------- */
 .hero {
-  background-color: var(--turquoise-clair);
-  padding: 4rem 0;
-}
-
-.hero-inner {
-  display: grid;
-  grid-template-columns: 1.2fr 1fr;
-  gap: 3rem;
-  align-items: center;
+  background-color: #e3f4f3;
+  padding: 4em 0;
 }
 
 .hero-texte p {
-  font-size: 1.1rem;
-  color: var(--texte-doux);
-  margin-bottom: 2rem;
+  font-size: 1.1em;
+  color: #5a636b;
+  margin-bottom: 2em;
 }
 
 .hero-photo {
-  background-color: var(--blanc);
+  background-color: #ffffff;
 }
 
 /* ---------- Cartes des pôles ---------- */
+/* Largeur fixe : les cartes passent à la ligne d'elles-mêmes sur petit écran */
 .cartes {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
+  text-align: center;
 }
 
 .carte {
-  background-color: var(--blanc);
-  border: 1px solid var(--gris);
-  border-top: 5px solid var(--turquoise);
-  border-radius: var(--rayon);
-  padding: 1.8rem;
+  display: inline-block;
+  width: 260px;
+  margin: 0.75em;
+  vertical-align: top;
+  text-align: left;
+  background-color: #ffffff;
+  border: 1px solid #d9dcdf;
+  border-top: 5px solid #1f9e96;
+  border-radius: 8px;
+  padding: 1.5em;
 }
 
 .carte:nth-child(2) {
-  border-top-color: var(--orange);
+  border-top-color: #e2672e;
 }
 
 .carte a {
-  font-weight: 700;
-  color: var(--orange-fonce);
+  font-weight: bold;
+  color: #c4521d;
 }
 
 /* ---------- Bandeau d'appel ---------- */
 .bandeau {
-  background-color: var(--turquoise-fonce);
-  color: var(--blanc);
+  background-color: #15756f;
+  color: #ffffff;
   text-align: center;
 }
 
 .bandeau h2 {
-  color: var(--blanc);
+  color: #ffffff;
 }
 
 .bandeau p {
-  margin-bottom: 2rem;
+  margin-bottom: 2em;
 }
 
 /* ---------- En-tête des pages intérieures ---------- */
 .entete-page {
-  background-color: var(--turquoise-clair);
-  padding: 3rem 0;
+  background-color: #e3f4f3;
+  padding: 3em 0;
   text-align: center;
 }
 
 .entete-page h1 {
-  color: var(--turquoise-fonce);
+  color: #15756f;
 }
 
 .entete-page p {
-  color: var(--texte-doux);
-  max-width: 650px;
+  color: #5a636b;
+  width: 70%;
   margin: 0 auto;
 }
 
 /* ---------- Page activités ---------- */
 .etiquette {
   display: inline-block;
-  background-color: var(--orange-fonce);
-  color: var(--blanc);
-  font-size: 0.8rem;
-  font-weight: 700;
+  background-color: #c4521d;
+  color: #ffffff;
+  font-size: 0.8em;
+  font-weight: bold;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0.2rem 0.7rem;
+  padding: 0.2em 0.7em;
   border-radius: 20px;
-  margin: 0 0 0.8rem;
-}
-
-/* Inverse l'ordre texte / photo pour alterner */
-.inverse > div:first-child {
-  order: 2;
+  margin: 0 0 0.8em;
 }
 
 .liste {
-  padding-left: 1.2rem;
+  padding-left: 1.2em;
 }
 
 .liste li {
-  margin-bottom: 0.4rem;
-}
-
-.liste li::marker {
-  color: var(--orange);
+  margin-bottom: 0.4em;
 }
 
 .hub {
   text-align: center;
-  border-top: 4px solid var(--orange);
+  border-top: 4px solid #e2672e;
   background-color: #fdf0e9;
 }
 
-.hub p {
-  max-width: 650px;
+/* Paragraphes de texte du Hub (l'étiquette n'est pas concernée) */
+.hub h2 + p,
+.hub p + p {
+  width: 70%;
   margin-left: auto;
   margin-right: auto;
 }
 
 .hub .btn {
-  margin-top: 1rem;
+  margin-top: 1em;
 }
 
 /* ---------- Page contact ---------- */
-.contact {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr;
-  gap: 3rem;
-  align-items: start;
+.formulaire,
+.coordonnees {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.formulaire {
+  width: 50%;
+}
+
+.coordonnees {
+  width: 37%;
+  margin-left: 5%;
+  background-color: #f4f5f6;
+  border-left: 5px solid #1f9e96;
+  border-radius: 8px;
+  padding: 2em 2%;
 }
 
 .champ {
-  margin-bottom: 1.2rem;
+  margin-bottom: 1.2em;
 }
 
 .champ label {
   display: block;
   font-weight: 600;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.4em;
 }
 
 .champ input,
 .champ select,
 .champ textarea {
-  width: 100%;
-  padding: 0.7rem;
-  font-family: inherit;
-  font-size: 1rem;
-  color: var(--texte);
-  border: 1px solid var(--gris);
-  border-radius: var(--rayon);
-  background-color: var(--blanc);
+  width: 95%;
+  padding: 0.7em 2%;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1em;
+  color: #23292f;
+  border: 1px solid #d9dcdf;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.champ select {
+  width: 99%;
 }
 
 .champ input:focus,
 .champ select:focus,
 .champ textarea:focus {
-  outline: 2px solid var(--turquoise);
-  border-color: var(--turquoise);
-}
-
-.champ textarea {
-  resize: vertical;
-}
-
-.coordonnees {
-  background-color: var(--gris-clair);
-  border-left: 5px solid var(--turquoise);
-  border-radius: var(--rayon);
-  padding: 2rem;
+  border-color: #1f9e96;
+  box-shadow: 0px 0px 4px #1f9e96;
 }
 
 .bloc-info {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.5em;
 }
 
 .bloc-info h3 {
-  font-size: 1rem;
-  color: var(--orange-fonce);
-  margin-bottom: 0.3rem;
+  font-size: 1em;
+  color: #c4521d;
+  margin-bottom: 0.3em;
 }
 
 .bloc-info p {
@@ -425,89 +407,16 @@ h3 {
 }
 
 .reseaux {
-  list-style: none;
+  list-style-type: none;
   padding: 0;
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+}
+
+.reseaux li {
+  display: inline-block;
+  margin-right: 1em;
 }
 
 .reseaux a {
   font-weight: 600;
-}
-
-/* ==========================================================
-   Responsive
-   ========================================================== */
-
-/* ---------- Tablette ---------- */
-@media (max-width: 900px) {
-  h1 {
-    font-size: 2rem;
-  }
-
-  .hero-inner,
-  .deux-colonnes,
-  .contact {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
-
-  /* Sur une seule colonne, le texte repasse avant la photo */
-  .inverse > div:first-child {
-    order: 0;
-  }
-
-  .cartes {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .photo {
-    min-height: 220px;
-  }
-}
-
-/* ---------- Téléphone ---------- */
-@media (max-width: 600px) {
-  h1 {
-    font-size: 1.7rem;
-  }
-
-  h2 {
-    font-size: 1.45rem;
-  }
-
-  .site-header {
-    position: static;
-  }
-
-  .header-inner {
-    flex-direction: column;
-    gap: 0.6rem;
-    padding: 0.8rem 0;
-  }
-
-  .nav ul {
-    gap: 1.2rem;
-  }
-
-  .hero,
-  .section {
-    padding: 2.5rem 0;
-  }
-
-  .cartes {
-    grid-template-columns: 1fr;
-  }
-
-  .btn {
-    display: block;
-    text-align: center;
-  }
-
-  .footer-inner {
-    flex-direction: column;
-    gap: 1rem;
-  }
 }

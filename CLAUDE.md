@@ -8,6 +8,8 @@ Site vitrine de INGECO TERRITOIRES (SASU à vocation sociale), projet scolaire B
 
 Contrainte imposée par le cahier des charges : **HTML + CSS uniquement, sans framework, sans JavaScript, sans outil de build**. Une seule feuille de style commune : `css/style.css`.
 
+**N'utiliser que les notions vues en cours** (CM1 HTML, CM2 CSS et solutions des TP dans `~/Documents/IUT/DevWeb/`). Donc pas de flexbox, grid, `@media`, variables CSS, `rem`, `box-sizing`, `max-width`/`min-height`, `line-height`, `transition`, `::marker`, `outline`, attributs `aria-*` / `autocomplete`, liens `tel:`. La mise en page se fait comme dans les TP : `display: inline-block` + `width` en %, `float`, `vertical-align`, unités `px`/`em`/`%`.
+
 ## Lancer / vérifier
 
 Pas de build, pas de tests, pas de dépendances. Ouvrir `index.html` dans un navigateur. Capture rapide en ligne de commande :
@@ -21,10 +23,10 @@ Chrome headless impose une largeur minimale de 500 px : pour tester le mobile, u
 ## Architecture
 
 - 3 pages : `index.html` (accueil), `activites.html` (3 pôles + Hub Jeunesse), `contact.html` (formulaire + coordonnées).
-- **Header et footer sont dupliqués dans les 3 pages** (pas d'inclusion possible en HTML pur) : toute modification doit être reportée dans les 3 fichiers. Seul l'`aria-current="page"` du lien de navigation change d'une page à l'autre.
+- **Header et footer sont dupliqués dans les 3 pages** (pas d'inclusion possible en HTML pur) : toute modification doit être reportée dans les 3 fichiers. Seule la classe `actif` du lien de navigation change d'une page à l'autre.
 - Les cartes de l'accueil pointent vers les ancres `activites.html#conseil`, `#formation`, `#engagement` ; garder ces `id` synchronisés.
-- `css/style.css` est organisé par sections commentées : variables (`:root`), base, header, footer, boutons, sections communes, accueil, pages intérieures, activités, contact, puis **responsive en fin de fichier** (`max-width: 900px` tablette, `max-width: 600px` téléphone).
-- Classes de mise en page réutilisées : `.container`, `.section`, `.section-grise`, `.deux-colonnes` (+ `.inverse` pour alterner texte/photo), `.cartes`/`.carte`, `.btn`/`.btn-blanc`, `.entete-page` (bandeau titre des pages intérieures).
+- `css/style.css` est organisé par sections commentées : palette (commentaire), base, header, footer, boutons, sections communes, accueil, pages intérieures, activités, contact. Pas de media queries (hors cours) : les cartes ont une largeur fixe et passent à la ligne seules, le reste est en %.
+- Classes de mise en page réutilisées : `.container`, `.section`, `.section-grise`, `.deux-colonnes` (pour alterner texte/photo, on inverse l'ordre des deux `div` dans le HTML), `.cartes`/`.carte`, `.btn`/`.btn-blanc`, `.entete-page` (bandeau titre des pages intérieures).
 
 ## Contenu provisoire
 
@@ -34,7 +36,7 @@ Chrome headless impose une largeur minimale de 500 px : pour tester le mobile, u
 
 ## Couleurs et accessibilité
 
-Couleurs issues du logo, définies en variables dans `:root` (turquoise, orange, leurs variantes `-fonce`, gris clair, texte sombre). Le turquoise et l'orange vifs ne passent pas le contraste WCAG AA avec du texte blanc : pour un fond sous du texte blanc, utiliser `--turquoise-fonce` ou `--orange-fonce` (survol : `--orange-tres-fonce`). Les teintes vives sont réservées au logo, aux bordures et aux décorations.
+Couleurs issues du logo, écrites en hexadécimal (variables CSS hors cours) et listées dans le commentaire en tête de `css/style.css`. Le turquoise (`#1f9e96`) et l'orange (`#e2672e`) vifs ne passent pas le contraste WCAG AA avec du texte blanc : pour un fond sous du texte blanc, utiliser le turquoise foncé `#15756f` ou l'orange foncé `#c4521d` (survol : `#a8431a`). Les teintes vives sont réservées au logo, aux bordures et aux décorations.
 
 ## Commits
 
