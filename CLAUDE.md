@@ -30,7 +30,7 @@ Chrome headless impose une largeur minimale de 500 px : pour tester le mobile, u
 
 ## Contenu provisoire
 
-- Les textes ne sont pas encore écrits : chaque texte est une **description entre crochets** `[...]` de ce qui doit être affiché. Ne pas inventer de vrais textes à la place, sauf demande explicite.
+- Les textes sont préparés dans `textes.txt` (ignoré par git), à partir du cahier des charges. Ceux qu'on a pu écrire sont déjà dans le site. Les autres restent une **description entre crochets** `[...]` en attendant les infos de la cliente. Ne pas inventer de vrais textes à leur place, sauf demande explicite.
 - Les photos sont des blocs `<div class="photo">` en pointillés décrivant l'image attendue, à remplacer par `<img src="images/..." alt="...">` (dossier `images/`).
 - Coordonnées, liens réseaux sociaux (`href="#"`) et `action="#"` du formulaire restent à renseigner.
 
