@@ -2,7 +2,7 @@
    INGECO TERRITOIRES - Feuille de style commune
    ========================================================== */
 
-/* ---------- Couleurs utilisées (issues du logo) ----------
+/* ---------- Couleurs utilisées (issues du cahier des charges) ----------
    turquoise          #1f9e96   (logo, bordures, décorations)
    turquoise foncé    #15756f   (fonds sous texte blanc, titres, liens)
    turquoise clair    #e3f4f3   (fonds de bandeaux)
@@ -196,17 +196,36 @@ h3 {
   margin: 0 auto 2.5em;
 }
 
+/* Image d'illustration avec sa légende (marges du navigateur retirées) */
+.illustration {
+  margin: 0;
+}
+
 /* Deux colonnes côte à côte (texte / photo) */
-.deux-colonnes > div,
-.hero-inner > div {
+.deux-colonnes > *,
+.hero-inner > * {
   display: inline-block;
   width: 46%;
   vertical-align: middle;
 }
 
-.deux-colonnes > div + div,
-.hero-inner > div + div {
+.deux-colonnes > * + *,
+.hero-inner > * + * {
   margin-left: 5%;
+}
+
+.illustration img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.illustration figcaption {
+  margin-top: 0.4em;
+  font-size: 0.8em;
+  font-style: italic;
+  color: #5a636b;
+  text-align: right;
 }
 
 /* Emplacement photo en attendant les vraies images */
@@ -233,10 +252,6 @@ h3 {
   font-size: 1.1em;
   color: #5a636b;
   margin-bottom: 2em;
-}
-
-.hero-photo {
-  background-color: #ffffff;
 }
 
 /* ---------- Cartes des pôles ---------- */

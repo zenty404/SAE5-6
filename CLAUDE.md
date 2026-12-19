@@ -31,7 +31,8 @@ Chrome headless impose une largeur minimale de 500 px : pour tester le mobile, u
 ## Contenu provisoire
 
 - Les textes sont préparés dans `textes.txt` (ignoré par git), à partir du cahier des charges. Ceux qu'on a pu écrire sont déjà dans le site. Les autres restent une **description entre crochets** `[...]` en attendant les infos de la cliente. Ne pas inventer de vrais textes à leur place, sauf demande explicite.
-- Les photos sont des blocs `<div class="photo">` en pointillés décrivant l'image attendue, à remplacer par `<img src="images/..." alt="...">` (dossier `images/`).
+- 4 images générées par IA (Canva) sont en place : `images/provisoire-*.jpg`, dans des `<figure class="illustration">` avec la légende « Image d'illustration provisoire ». Elles sont à remplacer par les vraies photos de la structure.
+- La photo des dirigeantes reste un bloc `<div class="photo">` en pointillés. Ne pas la générer : ce sont de vraies personnes.
 - Coordonnées, liens réseaux sociaux (`href="#"`) et `action="#"` du formulaire restent à renseigner.
 
 ## Couleurs et accessibilité
